@@ -3,9 +3,10 @@ import TodosDao from "./dao";
 const STATES = ["disconnected", "connected", "connecting", "disconnecting"];
 export default function Lab6(app) {
   const dao = TodosDao();
-  app.get("/lab6/connection", (req, res) => {
+  app.get("/lab6/status", (req, res) => {
     const { readyState, name, host } = mongoose.connection;
     res.json({
+      mongo: readyState === 1,
       status: STATES[readyState] ?? "unknown",
       database: name,
       host,
