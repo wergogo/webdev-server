@@ -1,0 +1,57 @@
+[
+  {
+    "_id": "QZ101",
+    "course": "RS101",
+    "title": "Q1 - RS Basics",
+    "description": "<p>This sample quiz has one question of each type. Take it up to 3 times.</p>",
+    "quizType": "GRADED_QUIZ",
+    "assignmentGroup": "QUIZZES",
+    "shuffleAnswers": true,
+    "timeLimit": 20,
+    "multipleAttempts": true,
+    "howManyAttempts": 3,
+    "showCorrectAnswers": "IMMEDIATELY",
+    "accessCode": "",
+    "oneQuestionAtATime": true,
+    "webcamRequired": false,
+    "lockQuestionsAfterAnswering": false,
+    "published": true,
+    "questions": [
+      {
+        "_id": "QZ101-Q1",
+        "type": "MULTIPLE_CHOICE",
+        "title": "Newton's laws",
+        "points": 4,
+        "question": "<p>Correct Answer is C?</p>",
+        "choices": [
+          { "_id": "QZ101-Q1-A", "text": "First law", "correct": false },
+          { "_id": "QZ101-Q1-B", "text": "Second law", "correct": false },
+          { "_id": "QZ101-Q1-C", "text": "Third law", "correct": true },
+          { "_id": "QZ101-Q1-D", "text": "Fourth Law", "correct": false }
+        ],
+        "correctAnswer": true,
+        "possibleAnswers": []
+      },
+      {
+        "_id": "QZ101-Q2",
+        "type": "TRUE_FALSE",
+        "title": "TF TEST",
+        "points": 3,
+        "question": "<p>answer is TRue.</p>",
+        "choices": [],
+        "correctAnswer": true,
+        "possibleAnswers": []
+      },
+      {
+        "_id": "QZ101-Q3",
+        "type": "FILL_IN_BLANK",
+        "title": "BLANK",
+        "points": 3,
+        "question": "<p>Answer can be newton, newtons, or N.</p>",
+        "choices": [],
+        "correctAnswer": true,
+        "possibleAnswers": ["newton", "newtons", "N"]
+      }
+    ]
+  }
+]
